@@ -1,0 +1,11 @@
+schema:
+- schema.graphqls
+exec:
+  filename: generated.go
+  package: main
+model:
+  filename: models_gen.go
+  package: main
+resolver:
+  filename: resolver.go
+  type: Resolver
